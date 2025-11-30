@@ -1,0 +1,39 @@
+{
+  "name": "CommandEspnow",
+  "version": "1.0.0",
+  "keywords": "CommandEspnow",
+  "description": "CommandEspnow",
+  "authors": [
+    {
+      "name": "fmeng",
+      "email": "fmeng123@gmail.com",
+      "url": "https://github.com/fmeng"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fmeng/CommandEspnow.git"
+  },
+  "export": {
+    "include": [
+      "src",
+      "examples",
+      "LICENSE",
+      "README.md"
+    ],
+    "exclude": [
+      ".DS_Store",
+      "src/.DS_Store",
+      "main.cpp",
+      "src/main.cpp"
+    ]
+  },
+//  "dependencies": {
+//    "bblanchon/ArduinoJson": "^6.21.0",
+//    "me-no-dev/ESPAsyncWebServer": "^1.2.3"
+//  },
+  "headers": "CommandEspnow.h",
+  "license": "Apache-2.0",
+  "frameworks": "*",
+  "platforms": "*"
+}
